@@ -3,7 +3,7 @@
 ## Table of contents
 
 - [Python class](Python-class)
-- [Arguments-explaination](Arguments explaination)
+- [Arguments-explaination](Arguments-explaination)
 - [Structure](Structure)
 - [Examples](Examples)
 
