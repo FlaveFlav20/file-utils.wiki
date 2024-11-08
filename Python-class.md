@@ -1,5 +1,7 @@
 [Home](Home)
 
+## Python-class
+
 If we translate the rust into python, we'll have:
 ```py
 class WithEOL:
