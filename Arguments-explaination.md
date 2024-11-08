@@ -1,5 +1,6 @@
 [Home](#Home) \
-[Previous page](Python-class)
+[Previous page](Python-class) \
+[Next page](Examples)
 
 ## Arguments-explaination
 
