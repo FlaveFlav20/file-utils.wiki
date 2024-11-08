@@ -1,3 +1,5 @@
+[Home](Home)
+
 ## Table of contents
 - [Example-file](#Example-file)
 - [Example-simple-head](#Example-simple-head)
@@ -264,3 +266,5 @@ Stdout:
 ```sh
 ['[Warning]:Entity not found', '[Error]:Unable to recover data', '[Warning]:Indentation']
 ```
+
+[Home](Home)
