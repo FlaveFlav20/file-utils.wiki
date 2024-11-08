@@ -1,4 +1,5 @@
-[Home](#Home)
+[Home](#Home) \
+[Previous page](Python-class)
 
 ## Arguments-explaination
 
