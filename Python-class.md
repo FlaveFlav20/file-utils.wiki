@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home) \
 [Next page](Arguments-explaination)
 
 ## Python-class
@@ -49,5 +49,5 @@ class WithEOL:
         ...
 ```
 
-[Home](Home)
+[Home](Home) \
 [Next page](Arguments-explaination)
