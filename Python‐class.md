@@ -1,3 +1,5 @@
+[Home](#Home)
+
 If we translate the rust into python, we'll have:
 ```py
 class WithEOL:
@@ -43,3 +45,5 @@ class WithEOL:
                     regex_pass: list = []):
         ...
 ```
+
+[Home](#Home)
