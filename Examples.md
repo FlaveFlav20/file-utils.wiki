@@ -1,5 +1,5 @@
-[Home](Home)
-[Previous page](Arguments explaination)
+[Home](Home) \
+[Previous page](Arguments-explaination)
 
 ## Table of contents
 - [Example-file](#Example-file)
@@ -267,5 +267,5 @@ Stdout:
 ```sh
 ['[Warning]:Entity not found', '[Error]:Unable to recover data', '[Warning]:Indentation']
 ```
-
-[Home](Home)
+[Home](Home) \
+[Previous page](Arguments-explaination)
