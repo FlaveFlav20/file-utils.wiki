@@ -1,5 +1,5 @@
 [Home](Home) \
-[Previous page](Installation) \
+[Previous page](Home) \
 [Next page](Python-class)
 
 ## Installation
@@ -16,5 +16,5 @@ From source:
 maturin develop
 ```
 [Home](Home) \
-[Previous page](Installation) \
+[Previous page](Home) \
 [Next page](Python-class)
