@@ -1,5 +1,6 @@
 [Home](Home) \
-[Next page](Arguments-explaination)
+[Previous page](Home) \
+[Next page](Python-class)
 
 ## Installation
 
@@ -14,3 +15,6 @@ From source:
 ```sh
 maturin develop
 ```
+[Home](Home) \
+[Previous page](Home) \
+[Next page](Python-class)
