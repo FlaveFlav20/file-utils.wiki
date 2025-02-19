@@ -1,4 +1,5 @@
 [Home](Home) \
+[Previous page](Installation) \
 [Next page](Arguments-explaination)
 
 ## Python-class
@@ -98,4 +99,5 @@ class WithCustomDelims:
 ```
 
 [Home](Home) \
+[Previous page](Installation) \
 [Next page](Arguments-explaination)
