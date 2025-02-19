@@ -2,16 +2,22 @@
 [Previous page](Arguments-explaination)
 
 ## Table of contents
-- [Example-file](#Example-file)
-- [Example-simple-head](#Example-simple-head)
-- [Example-simple-tail](#Example-simple-tail)
-- [Example-simple-between](#Example-simple-between)
-- [Example-simple-parse](#Example-simple-parse)
-- [Example-simple-count_lines](#Example-simple-count_lines)
-- [Example-remove_empty_string](#Example-remove_empty_string)
-- [Example-regex_keep](#Example-regex_keep)
-- [Example-regex_pass](#Example-regex_pass)
-- [Example-restrict](#Example-restrict)
+- **WithEOL: python**:
+    - [Example-file](#Example-file)
+    - Examples:
+        - [Example-simple-head](#Example-simple-head-python)
+        - [Example-simple-tail](#Example-simple-tail-python)
+        - [Example-simple-between](#Example-simple-between-python)
+        - [Example-simple-parse](#Example-simple-parse-python)
+        - [Example-simple-count_lines](#Example-simple-count_lines-python)
+        - [Example-remove_empty_string](#Example-remove_empty_string-python)
+        - [Example-regex_keep](#Example-regex_keep-python)
+        - [Example-regex_pass](#Example-regex_pass-python)
+        - [Example-restrict](#Example-restrict-python)
+- **WithCustomDelims: python**:
+    - [How to use it?](#How-to-use-it-python)
+    - [What delim can be used?](#What-delim-can-be-used-python)
+    - [With more than one delimiter?](#With-more-than-one-delimiter-python)
 
 ## WithEOL-python
 
