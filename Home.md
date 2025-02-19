@@ -1,3 +1,5 @@
+[Next page](Installation)
+
 # file utils
 
 ## Table of contents
@@ -24,3 +26,5 @@ for line in f.readlines():
 - With the second one, there is a time issue because a loop can be very slow in python.
 
 So, this package gives tools to easily read a file with efficiently. It's based on Linux tools like **grep**, **sed**, **cat**, **head**, **tail** and tested with them.
+
+[Next page](Installation)
