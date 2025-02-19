@@ -1,5 +1,5 @@
 [Home](Home) \
-[Next page](Arguments explaination)
+[Next page](Arguments-explaination)
 
 ## Installation
 
